@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QUE FOME - Delivery de lanches, pizzas, porções e bebidas.">
+  <title>QUE FOME | Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MENU ===== -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#inicio" class="logo">QUE <span>FOME</span> 🍔</a>
+        <ul>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="estradas.html">Estradas</a></li>
+        </ul>
+        <button class="btn-carrinho" id="abrir-carrinho">
+          🛒 Carrinho <span id="contador">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== INÍCIO ===== -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <span class="selo">🔥 Entrega rápida em até 40 min</span>
+        <h1>Bateu a <span>fome?</span></h1>
+        <p>Lanches, pizzas, porções e bebidas geladas direto na sua porta. Peça agora e acabe com a fome!</p>
+        <a href="#cardapio" class="btn">Ver cardápio</a>
+      </div>
+    </section>
+
+    <!-- ===== CARDÁPIO ===== -->
+    <section id="cardapio">
+      <div class="container">
+        <div class="titulo"><h2>Nosso cardápio</h2></div>
+
+        <div class="categorias" id="categorias">
+          <button class="cat ativa" data-cat="todos">Todos</button>
+          <button class="cat" data-cat="lanches">🍔 Lanches</button>
+          <button class="cat" data-cat="pizzas">🍕 Pizzas</button>
+          <button class="cat" data-cat="porcoes">🍟 Porções</button>
+          <button class="cat" data-cat="bebidas">🥤 Bebidas</button>
+          <button class="cat" data-cat="sobremesas">🍫 Sobremesas</button>
+        </div>
+
+        <div class="produtos" id="produtos"></div>
+      </div>
+    </section>
+
+    <!-- ===== COMO FUNCIONA ===== -->
+    <section id="como-funciona" class="alt">
+      <div class="container">
+        <div class="titulo"><h2>Como funciona</h2></div>
+        <div class="passos">
+          <div class="passo">
+            <div class="icone">📋</div>
+            <h3>1. Escolha</h3>
+            <p>Navegue pelo cardápio e adicione seus itens favoritos ao carrinho.</p>
+          </div>
+          <div class="passo">
+            <div class="icone">📱</div>
+            <h3>2. Finalize</h3>
+            <p>Informe seus dados e envie o pedido pelo WhatsApp.</p>
+          </div>
+          <div class="passo">
+            <div class="icone">🛵</div>
+            <h3>3. Receba</h3>
+            <p>Seu pedido chega quentinho na sua porta em até 40 minutos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section id="contato">
+      <div class="container">
+        <div class="titulo"><h2>Contato</h2></div>
+        <div class="contato">
+          <p>📍 Rua das Palmeiras, 123 - Centro</p>
+          <p>🕒 Todos os dias, das 18h às 23h30</p>
+          <p>📱 WhatsApp: (18) 99999-9999</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer>
+    <p>© 2026 QUE FOME · Delivery · Todos os direitos reservados</p>
+    <video width="640" height="360" controls>
+      <source src="imagens/YTSave.to_YouTube_Media_IS1XHAJVURI_Comercial-incrível-de-hambúrguer-artesanal_001_1080p.mp4" type="video/mp4">
+    </video>
+  </footer>
+
+  <!-- ===== CARRINHO (gaveta lateral) ===== -->
+  <div class="fundo" id="fundo"></div>
+  <aside class="carrinho" id="carrinho">
+    <div class="carrinho-topo">
+      <h3>Seu pedido</h3>
+      <button id="fechar-carrinho" aria-label="Fechar">✕</button>
+    </div>
+
+    <div class="carrinho-itens" id="itens-carrinho"></div>
+
+    <div class="carrinho-base">
+      <div class="total">
+        <span>Total</span>
+        <strong id="total">R$ 0,00</strong>
+      </div>
+
+      <input type="text" id="cliente-nome" placeholder="Seu nome">
+      <input type="text" id="cliente-endereco" placeholder="Endereço de entrega">
+      <select id="pagamento">
+        <option value="Pix">Pix</option>
+        <option value="Cartão">Cartão (na entrega)</option>
+        <option value="Dinheiro">Dinheiro</option>
+      </select>
+
+      <button class="btn btn-full" id="finalizar">Enviar pedido no WhatsApp</button>
+      <button class="limpar" id="limpar">Limpar carrinho</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

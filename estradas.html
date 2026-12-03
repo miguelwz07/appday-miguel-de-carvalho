@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rota Viva | Estradas e Rodovias do Brasil</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="rodovia.css">    
+  <meta name="description" content="Informações sobre rodovias brasileiras, segurança no trânsito, sinalização e planejamento de viagem.">
+  <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+
+  <!-- CABEÇALHO / MENU -->
+  <header>
+    <div class="container nav">
+      <a href="#inicio" class="logo">ROTA<span>VIVA</span></a>
+      <nav>
+        <ul>
+          <li><a href="#rodovias">Rodovias</a></li>
+          <li><a href="#sinalizacao">Sinalização</a></li>
+          <li><a href="#seguranca">Segurança</a></li>
+          <li><a href="#viagem">Viagem</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="index.html">Com fome?</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <div class="hero" id="inicio">
+      <div class="container">
+        <h1>Conectando o Brasil,<br><span>quilômetro a quilômetro</span></h1>
+        <p>Texto de apresentação do site.</p>
+        <a href="#rodovias" class="btn">Explorar rodovias</a>
+      </div>
+      <div class="pista"></div>
+    </div>
+
+    <!-- ESTATÍSTICAS -->
+    <section>
+      <div class="container">
+        <div class="titulo">
+          <h2>O Brasil sobre rodas</h2>
+          <p>Subtítulo da seção.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong data-alvo="60">0</strong><span>Descrição</span></div>
+          <div class="stat"><strong data-alvo="27">0</strong><span>Descrição</span></div>
+          <div class="stat"><strong data-alvo="5">0</strong><span>Descrição</span></div>
+          <div class="stat"><strong data-alvo="24">0</strong><span>Descrição</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RODOVIAS -->
+    <section id="rodovias">
+      <div class="container">
+        <div class="titulo">
+          <h2>Principais rodovias federais</h2>
+          <p>Subtítulo da seção.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="escudo">BR-101</span>
+            <h3>Nome da rodovia</h3>
+            <p>Descrição da rodovia.</p>
+            <span class="tag">Categoria</span>
+          </article>
+          <!-- repita o <article> para cada rodovia -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SINALIZAÇÃO -->
+    <section id="sinalizacao">
+      <div class="container">
+        <div class="titulo">
+          <h2>Sinalização de trânsito</h2>
+          <p>Subtítulo da seção.</p>
+        </div>
+        <div class="placas">
+          <div class="placa">
+            <div class="forma pare">PARE</div>
+            <h4>Parada obrigatória</h4>
+            <p>Descrição da placa.</p>
+          </div>
+          <!-- repita .placa: velocidade, perigo, info -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SEGURANÇA -->
+    <section id="seguranca">
+      <div class="container">
+        <div class="titulo">
+          <h2>Dicas de segurança na estrada</h2>
+          <p>Subtítulo da seção.</p>
+        </div>
+        <ul class="dicas">
+          <li><strong>Título da dica</strong>Texto da dica.</li>
+          <!-- repita os <li> -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- CALCULADORA DE VIAGEM -->
+    <section id="viagem">
+      <div class="container">
+        <div class="titulo">
+          <h2>Calculadora de viagem</h2>
+          <p>Subtítulo da seção.</p>
+        </div>
+        <div class="calc">
+          <form id="formCalc">
+            <label for="dist">Distância (km)</label>
+            <input type="number" id="dist" min="1" step="any" required>
+
+            <label for="cons">Consumo do veículo (km/l)</label>
+            <input type="number" id="cons" min="1" step="any" required>
+
+            <label for="preco">Preço do combustível (R$/litro)</label>
+            <input type="number" id="preco" min="0.1" step="any" required>
+
+            <label for="vel">Velocidade média (km/h)</label>
+            <input type="number" id="vel" min="1" step="any" required>
+
+            <button type="submit" class="btn">Calcular</button>
+          </form>
+          <div id="resultado"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+      <div class="container">
+        <div class="titulo">
+          <h2>Fale conosco</h2>
+          <p>Subtítulo da seção.</p>
+        </div>
+        <form class="contato" id="formContato">
+          <input type="text" id="nome" placeholder="Seu nome" required>
+          <input type="email" id="email" placeholder="Seu e-mail" required>
+          <textarea id="msg" rows="5" placeholder="Sua mensagem" required></textarea>
+          <button type="submit" class="btn">Enviar mensagem</button>
+        </form>
+        <p id="msgOk"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="ano"></span> Rota Viva — Projeto educativo sobre estradas e rodovias.</p>
+    </div>
+  </footer>
+
+  <!-- <script src="script.js"></script> -->
+  <script src="script.js"></script>
+</body>
+</html>
